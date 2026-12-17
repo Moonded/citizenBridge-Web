@@ -1,0 +1,41 @@
+---
+import Download from "./icons/download.astro";
+import Github from "./icons/github.astro";
+import Star from "./icons/star.astro";
+---
+
+<div class="border-b border-neutral-700">
+    <div class="mx-auto max-w-360 flex items-center gap-2 h-14 px-3 min-[360px]:gap-3 min-[360px]:px-4">
+        <div class="w-full max-w-360 flex space-x-10">
+            <a href="/" class="h-14 flex items-center font-sans font-semibold text-neutral-300 text-lg line-high tracking-tight gap-2.5">
+                <img class="h-9 w-9" src="MadeByTheCommunity_White.png" alt="" />
+                citizenBridge
+            </a>
+            <a href="" class="h-14 flex items-center font-sans font-semibold text-neutral-500 stroke-neutral-500">
+                <div class="flex border border-transparent hover:bg-[#141419] hover:stroke-neutral-100 hover:text-neutral-200 rounded-xl py-1 px-2 transition-colors gap-1">
+                    <Download class="h-6 w-6" />
+                    Download
+                </div>
+            </a>
+            <div class="flex ml-auto space-x-4">
+                <div class="h-14 flex items-center">
+                    <a
+                        href="https://github.com/moonded/citizenbridge"
+                        class="h-min flex items-center hover:bg-[#141419] border border-transparent rounded-lg px-1.5 py-1 space-x-2 transition-all hover:[&_#starcounter]:bg-indigo-950 hover:[&_#starcounter]:*:fill-indigo-400 hover:[&_#starcounter]:*:stroke-indigo-400 hover:[&_#github_logo]:fill-white hover:[&_#starcounter]:*:text-indigo-400 hover:*:border-indigo-400"
+                    >
+                        <Github id="github_logo" class="h-5 w-5 fill-zinc-300" />
+                        <div id="starcounter" class="flex items-center border rounded-xl border-neutral-500 px-1 py-0.5 space-x-1 bg-zinc-900">
+                            <Star class="h-3 w-3 fill-zinc-400 stroke-zinc-400 mx-1" />
+                            <div class="h-4 text-sm flex items-center text-center pb-px pr-0.5 text-zinc-400 select-none">0</div>
+                        </div>
+                    </a>
+                </div>
+                <a href="/app" class="h-14 flex items-center font-sans font-semibild gap-0.5 text-neutral-500 stroke-neutral-500">
+                    <div class="border rounded-lg text-sm border-transparent pt-1 pb-1.5 px-3 hover:bg-[#8992ff] bg-indigo-400 text-black font-semibold transition-colors">
+                        Open the app
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
